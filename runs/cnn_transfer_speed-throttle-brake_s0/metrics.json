@@ -1,0 +1,157 @@
+{
+  "val_accuracy": 0.7075,
+  "params": 426525,
+  "test": {
+    "n_test": 13252,
+    "n_classes": 29,
+    "chance": 0.0345,
+    "accuracy": 0.6881,
+    "macro_f1": 0.6022,
+    "top3_accuracy": 0.9046,
+    "team_accuracy": 0.7951,
+    "errors_that_are_teammate": 0.3431,
+    "per_driver_accuracy": {
+      "ALB": 0.817,
+      "ALO": 0.78,
+      "ANT": 0.278,
+      "BEA": 0.497,
+      "BOR": 0.251,
+      "BOT": 0.683,
+      "COL": 0.348,
+      "DEV": 0.096,
+      "GAS": 0.847,
+      "HAD": 0.671,
+      "HAM": 0.494,
+      "HUL": 0.533,
+      "LAW": 0.639,
+      "LEC": 0.919,
+      "LIN": 0.081,
+      "MAG": 0.676,
+      "NOR": 0.808,
+      "OCO": 0.824,
+      "PER": 0.646,
+      "PIA": 0.732,
+      "RIC": 0.092,
+      "RUS": 0.775,
+      "SAI": 0.828,
+      "SAR": 0.637,
+      "STR": 0.745,
+      "TSU": 0.602,
+      "VER": 0.861,
+      "ZHO": 0.465
+    }
+  },
+  "test_transfer": {
+    "n_test": 15027,
+    "n_classes": 29,
+    "chance": 0.0345,
+    "accuracy": 0.1197,
+    "macro_f1": 0.0509,
+    "top3_accuracy": 0.3061,
+    "team_accuracy": 0.356,
+    "errors_that_are_teammate": 0.2684,
+    "per_driver_accuracy": {
+      "BOT": 0.076,
+      "COL": 0.0,
+      "HAD": 0.0,
+      "HAM": 0.146,
+      "HUL": 0.083,
+      "OCO": 0.395,
+      "PER": 0.235,
+      "SAI": 0.036,
+      "TSU": 0.02
+    }
+  },
+  "transfer_breakdown": [
+    {
+      "driver": "BOT",
+      "old_team": "Sauber",
+      "new_team": "Cadillac",
+      "laps": 799,
+      "self": 0.076,
+      "new_team_driver": 0.0,
+      "old_team_driver": 0.109,
+      "other": 0.815
+    },
+    {
+      "driver": "COL",
+      "old_team": "Williams",
+      "new_team": "Alpine",
+      "laps": 2121,
+      "self": 0.0,
+      "new_team_driver": 0.289,
+      "old_team_driver": 0.117,
+      "other": 0.594
+    },
+    {
+      "driver": "HAD",
+      "old_team": "Racing Bulls",
+      "new_team": "Red Bull Racing",
+      "laps": 963,
+      "self": 0.0,
+      "new_team_driver": 0.33,
+      "old_team_driver": 0.001,
+      "other": 0.669
+    },
+    {
+      "driver": "HAM",
+      "old_team": "Mercedes",
+      "new_team": "Ferrari",
+      "laps": 2387,
+      "self": 0.146,
+      "new_team_driver": 0.613,
+      "old_team_driver": 0.038,
+      "other": 0.203
+    },
+    {
+      "driver": "HUL",
+      "old_team": "Haas F1 Team",
+      "new_team": "Sauber",
+      "laps": 2159,
+      "self": 0.083,
+      "new_team_driver": 0.294,
+      "old_team_driver": 0.057,
+      "other": 0.566
+    },
+    {
+      "driver": "OCO",
+      "old_team": "Alpine",
+      "new_team": "Haas F1 Team",
+      "laps": 2197,
+      "self": 0.395,
+      "new_team_driver": 0.204,
+      "old_team_driver": 0.012,
+      "other": 0.389
+    },
+    {
+      "driver": "PER",
+      "old_team": "Red Bull Racing",
+      "new_team": "Cadillac",
+      "laps": 1013,
+      "self": 0.235,
+      "new_team_driver": 0.0,
+      "old_team_driver": 0.002,
+      "other": 0.763
+    },
+    {
+      "driver": "SAI",
+      "old_team": "Ferrari",
+      "new_team": "Williams",
+      "laps": 2262,
+      "self": 0.036,
+      "new_team_driver": 0.198,
+      "old_team_driver": 0.155,
+      "other": 0.611
+    },
+    {
+      "driver": "TSU",
+      "old_team": "Racing Bulls",
+      "new_team": "Red Bull Racing",
+      "laps": 1126,
+      "self": 0.02,
+      "new_team_driver": 0.428,
+      "old_team_driver": 0.009,
+      "other": 0.543
+    }
+  ]
+}

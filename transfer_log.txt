@@ -1,0 +1,77 @@
+device mps | 29 drivers | train 59,651 | val 4,968 | test 13,252 | test_other 0 | test_transfer 15,027
+epoch  1  loss 2.962  val acc 0.414  (78s)
+epoch  2  loss 2.012  val acc 0.375  (76s)
+epoch  3  loss 1.487  val acc 0.085  (76s)
+epoch  4  loss 1.278  val acc 0.222  (76s)
+epoch  5  loss 1.190  val acc 0.195  (76s)
+epoch  6  loss 1.114  val acc 0.329  (77s)
+epoch  7  loss 1.070  val acc 0.532  (77s)
+epoch  8  loss 0.991  val acc 0.610  (77s)
+epoch  9  loss 0.975  val acc 0.682  (76s)
+epoch 10  loss 0.950  val acc 0.883  (80s)
+epoch 11  loss 0.911  val acc 0.887  (76s)
+epoch 12  loss 0.885  val acc 0.899  (77s)
+epoch 13  loss 0.861  val acc 0.941  (76s)
+epoch 14  loss 0.847  val acc 0.939  (77s)
+epoch 15  loss 0.842  val acc 0.944  (76s)
+test: accuracy 0.930 (chance 0.035), macro-F1 0.881, top-3 0.995, team right 0.968, errors that are the teammate 0.535
+test_transfer: accuracy 0.153 (chance 0.035), macro-F1 0.064, top-3 0.309, team right 0.421, errors that are the teammate 0.316
+
+Drivers in their NEW team (never seen in training):
+driver        old_team        new_team  laps  self  new_team_driver  old_team_driver  other
+   BOT          Sauber        Cadillac   799 0.114            0.000            0.006  0.880
+   COL        Williams          Alpine  2121 0.000            0.215            0.350  0.435
+   HAD    Racing Bulls Red Bull Racing   963 0.000            0.808            0.018  0.174
+   HAM        Mercedes         Ferrari  2387 0.064            0.792            0.017  0.127
+   HUL    Haas F1 Team          Sauber  2159 0.427            0.377            0.050  0.146
+   OCO          Alpine    Haas F1 Team  2197 0.347            0.153            0.000  0.500
+   PER Red Bull Racing        Cadillac  1013 0.054            0.000            0.027  0.919
+   SAI         Ferrari        Williams  2262 0.003            0.490            0.031  0.476
+   TSU    Racing Bulls Red Bull Racing  1126 0.281            0.677            0.008  0.034
+saved to runs/cnn_transfer_speed-throttle-brake-n_gear-rpm_s0
+device mps | 29 drivers | train 59,651 | val 4,968 | test 13,252 | test_other 0 | test_transfer 15,027
+epoch  1  loss 3.154  val acc 0.270  (77s)
+epoch  2  loss 2.591  val acc 0.222  (76s)
+epoch  3  loss 2.232  val acc 0.161  (76s)
+epoch  4  loss 2.075  val acc 0.144  (76s)
+epoch  5  loss 1.921  val acc 0.263  (76s)
+epoch  6  loss 1.748  val acc 0.135  (79s)
+epoch  7  loss 1.646  val acc 0.474  (78s)
+epoch  8  loss 1.548  val acc 0.327  (78s)
+epoch  9  loss 1.494  val acc 0.364  (78s)
+epoch 10  loss 1.444  val acc 0.615  (78s)
+epoch 11  loss 1.351  val acc 0.584  (78s)
+epoch 12  loss 1.314  val acc 0.679  (79s)
+epoch 13  loss 1.265  val acc 0.708  (78s)
+epoch 14  loss 1.231  val acc 0.701  (78s)
+epoch 15  loss 1.215  val acc 0.691  (78s)
+test: accuracy 0.688 (chance 0.035), macro-F1 0.602, top-3 0.905, team right 0.795, errors that are the teammate 0.343
+test_transfer: accuracy 0.120 (chance 0.035), macro-F1 0.051, top-3 0.306, team right 0.356, errors that are the teammate 0.268
+
+Drivers in their NEW team (never seen in training):
+driver        old_team        new_team  laps  self  new_team_driver  old_team_driver  other
+   BOT          Sauber        Cadillac   799 0.076            0.000            0.109  0.815
+   COL        Williams          Alpine  2121 0.000            0.289            0.117  0.594
+   HAD    Racing Bulls Red Bull Racing   963 0.000            0.330            0.001  0.669
+   HAM        Mercedes         Ferrari  2387 0.146            0.613            0.038  0.203
+   HUL    Haas F1 Team          Sauber  2159 0.083            0.294            0.057  0.566
+   OCO          Alpine    Haas F1 Team  2197 0.395            0.204            0.012  0.389
+   PER Red Bull Racing        Cadillac  1013 0.235            0.000            0.002  0.763
+   SAI         Ferrari        Williams  2262 0.036            0.198            0.155  0.611
+   TSU    Racing Bulls Red Bull Racing  1126 0.020            0.428            0.009  0.543
+saved to runs/cnn_transfer_speed-throttle-brake_s0
+                                            run model    split                        channels  track_norm             test set  drivers  laps  chance  accuracy  macro_f1   top3  team_acc  errors_teammate
+   cnn_track_speed-throttle-brake-n_gear-rpm_s0   cnn    track speed+throttle+brake+n_gear+rpm       False                races       29  8883  0.0345    0.8852    0.8368 0.9833    0.9323           0.4225
+cnn_transfer_speed-throttle-brake-n_gear-rpm_s0   cnn transfer speed+throttle+brake+n_gear+rpm       False                races       29 13252  0.0345    0.9301    0.8807 0.9952    0.9675           0.5346
+cnn_transfer_speed-throttle-brake-n_gear-rpm_s0   cnn transfer speed+throttle+brake+n_gear+rpm       False new team (transfers)       29 15027  0.0345    0.1534    0.0635 0.3095    0.4210           0.3161
+           cnn_transfer_speed-throttle-brake_s0   cnn transfer            speed+throttle+brake       False                races       29 13252  0.0345    0.6881    0.6022 0.9046    0.7951           0.3431
+           cnn_transfer_speed-throttle-brake_s0   cnn transfer            speed+throttle+brake       False new team (transfers)       29 15027  0.0345    0.1197    0.0509 0.3061    0.3560           0.2684
+ cnn_weekend_speed-throttle-brake-n_gear-rpm_s0   cnn  weekend speed+throttle+brake+n_gear+rpm       False                races       29 15068  0.0345    0.9314    0.8820 0.9942    0.9618           0.4439
+ cnn_weekend_speed-throttle-brake-n_gear-rpm_s1   cnn  weekend speed+throttle+brake+n_gear+rpm       False                races       28 18678  0.0357    0.9201    0.9131 0.9893    0.9544           0.4896
+ cnn_weekend_speed-throttle-brake-n_gear-rpm_s2   cnn  weekend speed+throttle+brake+n_gear+rpm       False                races       29 26001  0.0345    0.8868    0.8458 0.9805    0.9302           0.3845
+            cnn_weekend_speed-throttle-brake_s0   cnn  weekend            speed+throttle+brake       False                races       29 15068  0.0345    0.6901    0.6005 0.8996    0.7866           0.3114
+lstm_weekend_speed-throttle-brake-n_gear-rpm_s0  lstm  weekend speed+throttle+brake+n_gear+rpm       False                races       29 15068  0.0345    0.8024    0.7317 0.9568    0.8646           0.3150
+    rf_track_speed-throttle-brake-n_gear-rpm_s0    rf    track speed+throttle+brake+n_gear+rpm       False                races       29  8883  0.0345    0.2222    0.1633 0.4700    0.3136           0.1175
+  rf_weekend_speed-throttle-brake-n_gear-rpm_s0    rf  weekend speed+throttle+brake+n_gear+rpm       False                races       29 15068  0.0345    0.3611    0.2732 0.5982    0.4919           0.2047
+             rf_weekend_speed-throttle-brake_s0    rf  weekend            speed+throttle+brake       False                races       29 15068  0.0345    0.2300    0.1700 0.4408    0.3523           0.1588
+   rf_within_speed-throttle-brake-n_gear-rpm_s0    rf   within speed+throttle+brake+n_gear+rpm       False                races       20   511  0.0500    0.7143    0.6933 0.9609    0.8023           0.3082

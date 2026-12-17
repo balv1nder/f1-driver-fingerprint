@@ -1,0 +1,35 @@
+{
+  "features": 77,
+  "test": {
+    "n_test": 511,
+    "n_classes": 20,
+    "chance": 0.05,
+    "accuracy": 0.7143,
+    "macro_f1": 0.6933,
+    "top3_accuracy": 0.9609,
+    "team_accuracy": 0.8023,
+    "errors_that_are_teammate": 0.3082,
+    "per_driver_accuracy": {
+      "ALB": 0.2,
+      "ALO": 0.692,
+      "BOT": 0.84,
+      "GAS": 0.174,
+      "HAM": 0.692,
+      "HUL": 0.4,
+      "LEC": 1.0,
+      "MAG": 0.88,
+      "NOR": 1.0,
+      "OCO": 0.6,
+      "PER": 0.538,
+      "PIA": 1.0,
+      "RIC": 0.84,
+      "RUS": 0.885,
+      "SAI": 1.0,
+      "SAR": 0.208,
+      "STR": 1.0,
+      "TSU": 1.0,
+      "VER": 0.385,
+      "ZHO": 0.815
+    }
+  }
+}

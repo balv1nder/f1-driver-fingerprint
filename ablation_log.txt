@@ -1,0 +1,74 @@
+device mps | 29 drivers | train 71,305 | val 6,525 | test 15,068 | test_other 0 | test_transfer 0
+epoch  1  loss 3.169  val acc 0.182  (93s)
+epoch  2  loss 2.545  val acc 0.307  (91s)
+epoch  3  loss 2.081  val acc 0.411  (91s)
+epoch  4  loss 1.877  val acc 0.365  (91s)
+epoch  5  loss 1.742  val acc 0.467  (91s)
+epoch  6  loss 1.625  val acc 0.319  (92s)
+epoch  7  loss 1.535  val acc 0.484  (92s)
+epoch  8  loss 1.462  val acc 0.524  (92s)
+epoch  9  loss 1.397  val acc 0.552  (92s)
+epoch 10  loss 1.333  val acc 0.596  (92s)
+epoch 11  loss 1.276  val acc 0.669  (92s)
+epoch 12  loss 1.231  val acc 0.691  (94s)
+epoch 13  loss 1.189  val acc 0.717  (95s)
+epoch 14  loss 1.165  val acc 0.731  (96s)
+epoch 15  loss 1.153  val acc 0.735  (95s)
+test: accuracy 0.725 (chance 0.035), macro-F1 0.648, top-3 0.904, team right 0.786, errors that are the teammate 0.221
+saved to runs/cnn_weekend_rpm_s0
+device mps | 29 drivers | train 71,305 | val 6,525 | test 15,068 | test_other 0 | test_transfer 0
+epoch  1  loss 3.157  val acc 0.200  (94s)
+epoch  2  loss 2.754  val acc 0.255  (97s)
+epoch  3  loss 2.409  val acc 0.332  (98s)
+epoch  4  loss 2.198  val acc 0.320  (98s)
+epoch  5  loss 2.055  val acc 0.337  (98s)
+epoch  6  loss 1.950  val acc 0.309  (97s)
+epoch  7  loss 1.855  val acc 0.462  (97s)
+epoch  8  loss 1.756  val acc 0.469  (97s)
+epoch  9  loss 1.667  val acc 0.533  (98s)
+epoch 10  loss 1.596  val acc 0.567  (98s)
+epoch 11  loss 1.530  val acc 0.555  (98s)
+epoch 12  loss 1.468  val acc 0.529  (98s)
+epoch 13  loss 1.422  val acc 0.573  (99s)
+epoch 14  loss 1.386  val acc 0.603  (99s)
+epoch 15  loss 1.369  val acc 0.601  (102s)
+test: accuracy 0.600 (chance 0.035), macro-F1 0.508, top-3 0.819, team right 0.691, errors that are the teammate 0.226
+saved to runs/cnn_weekend_throttle-brake_s0
+/Users/balvinder/Documents/CS/DeepLearning/f1-driver-fingerprint/models.py:51: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(enc, layers)
+device mps | 29 drivers | train 71,305 | val 6,525 | test 15,068 | test_other 0 | test_transfer 0
+epoch  1  loss 3.307  val acc 0.057  (17s)
+epoch  2  loss 3.056  val acc 0.185  (13s)
+epoch  3  loss 2.598  val acc 0.318  (13s)
+epoch  4  loss 2.302  val acc 0.370  (14s)
+epoch  5  loss 2.089  val acc 0.411  (14s)
+epoch  6  loss 1.935  val acc 0.513  (14s)
+epoch  7  loss 1.810  val acc 0.495  (14s)
+epoch  8  loss 1.714  val acc 0.507  (14s)
+epoch  9  loss 1.617  val acc 0.513  (14s)
+epoch 10  loss 1.540  val acc 0.539  (13s)
+epoch 11  loss 1.477  val acc 0.529  (14s)
+epoch 12  loss 1.421  val acc 0.548  (13s)
+epoch 13  loss 1.382  val acc 0.583  (13s)
+epoch 14  loss 1.347  val acc 0.574  (14s)
+epoch 15  loss 1.335  val acc 0.576  (14s)
+test: accuracy 0.589 (chance 0.035), macro-F1 0.528, top-3 0.861, team right 0.686, errors that are the teammate 0.237
+saved to runs/transformer_weekend_speed-throttle-brake-n_gear-rpm_s0
+                                                   run       model    split                        channels  track_norm             test set  drivers  laps  chance  accuracy  macro_f1   top3  team_acc  errors_teammate
+          cnn_track_speed-throttle-brake-n_gear-rpm_s0         cnn    track speed+throttle+brake+n_gear+rpm       False                races       29  8883  0.0345    0.8852    0.8368 0.9833    0.9323           0.4225
+       cnn_transfer_speed-throttle-brake-n_gear-rpm_s0         cnn transfer speed+throttle+brake+n_gear+rpm       False                races       29 13252  0.0345    0.9301    0.8807 0.9952    0.9675           0.5346
+       cnn_transfer_speed-throttle-brake-n_gear-rpm_s0         cnn transfer speed+throttle+brake+n_gear+rpm       False new team (transfers)       29 15027  0.0345    0.1534    0.0635 0.3095    0.4210           0.3161
+                  cnn_transfer_speed-throttle-brake_s0         cnn transfer            speed+throttle+brake       False                races       29 13252  0.0345    0.6881    0.6022 0.9046    0.7951           0.3431
+                  cnn_transfer_speed-throttle-brake_s0         cnn transfer            speed+throttle+brake       False new team (transfers)       29 15027  0.0345    0.1197    0.0509 0.3061    0.3560           0.2684
+                                    cnn_weekend_rpm_s0         cnn  weekend                             rpm       False                races       29 15068  0.0345    0.7254    0.6481 0.9041    0.7862           0.2214
+        cnn_weekend_speed-throttle-brake-n_gear-rpm_s0         cnn  weekend speed+throttle+brake+n_gear+rpm       False                races       29 15068  0.0345    0.9314    0.8820 0.9942    0.9618           0.4439
+        cnn_weekend_speed-throttle-brake-n_gear-rpm_s1         cnn  weekend speed+throttle+brake+n_gear+rpm       False                races       28 18678  0.0357    0.9201    0.9131 0.9893    0.9544           0.4896
+        cnn_weekend_speed-throttle-brake-n_gear-rpm_s2         cnn  weekend speed+throttle+brake+n_gear+rpm       False                races       29 26001  0.0345    0.8868    0.8458 0.9805    0.9302           0.3845
+                   cnn_weekend_speed-throttle-brake_s0         cnn  weekend            speed+throttle+brake       False                races       29 15068  0.0345    0.6901    0.6005 0.8996    0.7866           0.3114
+                         cnn_weekend_throttle-brake_s0         cnn  weekend                  throttle+brake       False                races       29 15068  0.0345    0.6001    0.5076 0.8192    0.6906           0.2264
+       lstm_weekend_speed-throttle-brake-n_gear-rpm_s0        lstm  weekend speed+throttle+brake+n_gear+rpm       False                races       29 15068  0.0345    0.8024    0.7317 0.9568    0.8646           0.3150
+           rf_track_speed-throttle-brake-n_gear-rpm_s0          rf    track speed+throttle+brake+n_gear+rpm       False                races       29  8883  0.0345    0.2222    0.1633 0.4700    0.3136           0.1175
+         rf_weekend_speed-throttle-brake-n_gear-rpm_s0          rf  weekend speed+throttle+brake+n_gear+rpm       False                races       29 15068  0.0345    0.3611    0.2732 0.5982    0.4919           0.2047
+                    rf_weekend_speed-throttle-brake_s0          rf  weekend            speed+throttle+brake       False                races       29 15068  0.0345    0.2300    0.1700 0.4408    0.3523           0.1588
+          rf_within_speed-throttle-brake-n_gear-rpm_s0          rf   within speed+throttle+brake+n_gear+rpm       False                races       20   511  0.0500    0.7143    0.6933 0.9609    0.8023           0.3082
+transformer_weekend_speed-throttle-brake-n_gear-rpm_s0 transformer  weekend speed+throttle+brake+n_gear+rpm       False                races       29 15068  0.0345    0.5891    0.5279 0.8607    0.6865           0.2371

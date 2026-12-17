@@ -1,0 +1,9 @@
+pandas>=2.0
+pyarrow>=14
+requests>=2.30
+certifi
+numpy
+scikit-learn
+matplotlib
+tabulate
+torch
