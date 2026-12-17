@@ -73,3 +73,13 @@ python analyze.py --compare           # results.md
 
 `runs/rf_within_*` is a debugging run on one weekend only (it leaks) and is not used in the report.
 The final report is in `report/`.
+
+## Demo
+
+```bash
+streamlit run app.py
+```
+
+Interactive demo on held-out laps only: pick a lap (or a mystery lap) and see the telemetry, the CNN's top guesses
+with and without RPM/gear, saliency on the track map and the whole-race vote; the team-transfer test with live
+predictions; the results charts. The video script is in `presentation/SCRIPT.md`.
